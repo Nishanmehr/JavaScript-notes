@@ -566,7 +566,420 @@ console.log(age >= 18 ? "Adult" : "Minor");
 ```
 
 ---
+---
 
+# Type Conversion (Type Casting)
+
+Type Conversion means converting one data type into another.
+
+Example:
+
+```javascript
+let age = "23";
+
+age = Number(age);
+
+console.log(age);
+```
+
+Output:
+
+```text
+23
+```
+
+---
+
+# Types of Type Conversion
+
+There are two types:
+
+1. Implicit Type Conversion (Automatic)
+2. Explicit Type Conversion (Manual)
+
+---
+
+# Implicit Type Conversion (Type Coercion)
+
+JavaScript automatically converts data types when required.
+
+Example:
+
+```javascript
+console.log("5" + 5);
+```
+
+Output:
+
+```text
+55
+```
+
+Reason:
+
+The `+` operator performs string concatenation if one operand is a string.
+
+---
+
+Example:
+
+```javascript
+console.log("10" - 5);
+```
+
+Output:
+
+```text
+5
+```
+
+Reason:
+
+The `-` operator converts strings into numbers before performing subtraction.
+
+---
+
+Examples:
+
+```javascript
+console.log("20" * 2); // 40
+
+console.log("20" / 2); // 10
+
+console.log("20" % 3); // 2
+```
+
+---
+
+# Important Rule
+
+Only the `+` operator performs string concatenation.
+
+Other arithmetic operators (`-`, `*`, `/`, `%`) convert strings into numbers.
+
+---
+
+# Explicit Type Conversion
+
+The programmer manually converts data types.
+
+JavaScript provides built-in functions.
+
+---
+
+## Number()
+
+Converts a value into Number.
+
+```javascript
+Number("100")
+```
+
+Output:
+
+```text
+100
+```
+
+Invalid conversion:
+
+```javascript
+Number("Hello")
+```
+
+Output:
+
+```text
+NaN
+```
+
+---
+
+## NaN
+
+NaN means:
+
+```text
+Not a Number
+```
+
+It represents an invalid numeric conversion.
+
+Example:
+
+```javascript
+Number("JavaScript")
+```
+
+Output:
+
+```text
+NaN
+```
+
+---
+
+## String()
+
+Converts any value into String.
+
+```javascript
+String(25)
+```
+
+Output:
+
+```text
+"25"
+```
+
+---
+
+## Boolean()
+
+Converts values into Boolean.
+
+Examples:
+
+```javascript
+Boolean(1)
+```
+
+Output:
+
+```text
+true
+```
+
+```javascript
+Boolean(0)
+```
+
+Output:
+
+```text
+false
+```
+
+```javascript
+Boolean("Hello")
+```
+
+Output:
+
+```text
+true
+```
+
+```javascript
+Boolean("")
+```
+
+Output:
+
+```text
+false
+```
+
+---
+
+# Truthy and Falsy Values
+
+Every value in JavaScript behaves as either **Truthy** or **Falsy**.
+
+---
+
+## Falsy Values
+
+These values behave like `false`:
+
+```javascript
+false
+
+0
+
+""
+
+null
+
+undefined
+
+NaN
+```
+
+---
+
+## Truthy Values
+
+Everything else is Truthy.
+
+Examples:
+
+```javascript
+"Hello"
+
+1
+
+-5
+
+[]
+
+{}
+
+"0"
+
+true
+```
+
+> Interview Tip:
+>
+> `"0"` (string) is Truthy.
+>
+> `0` (number) is Falsy.
+
+---
+
+# Template Literals
+
+Template Literals are strings enclosed in **backticks (` `)**.
+
+They support:
+
+- Variable interpolation
+- Expressions
+- Multi-line strings
+
+---
+
+## Without Template Literals
+
+```javascript
+let name = "Nishant";
+
+console.log("Hello " + name);
+```
+
+---
+
+## With Template Literals
+
+```javascript
+let name = "Nishant";
+
+console.log(`Hello ${name}`);
+```
+
+Output:
+
+```text
+Hello Nishant
+```
+
+---
+
+# String Interpolation
+
+Variables and expressions are inserted using `${}`.
+
+Example:
+
+```javascript
+let a = 10;
+let b = 20;
+
+console.log(`Sum = ${a + b}`);
+```
+
+Output:
+
+```text
+Sum = 30
+```
+
+---
+
+# Multi-line Strings
+
+```javascript
+let message = `Hello
+
+Welcome
+
+JavaScript`;
+```
+
+No need to use `\n`.
+
+---
+
+# Advantages of Template Literals
+
+- Easier to read
+- Cleaner code
+- Supports expressions
+- Supports multi-line strings
+- Preferred in modern JavaScript
+
+---
+
+# Common Interview Questions
+
+### What is Type Conversion?
+
+Converting one data type into another.
+
+---
+
+### Difference between Implicit and Explicit Type Conversion?
+
+**Implicit**
+
+- Done automatically by JavaScript.
+
+**Explicit**
+
+- Done manually using functions like `Number()`, `String()`, and `Boolean()`.
+
+---
+
+### Why does `"5" + 5` return `"55"`?
+
+Because `+` performs string concatenation when one operand is a string.
+
+---
+
+### What is NaN?
+
+NaN stands for **Not a Number**.
+
+---
+
+### Difference between `0` and `"0"`?
+
+- `0` → Falsy
+- `"0"` → Truthy
+
+---
+
+### What are Template Literals?
+
+Strings written using backticks that support interpolation and multi-line text.
+
+---
+
+### What is String Interpolation?
+
+Using `${}` to insert variables or expressions inside a template literal.
+
+---
+
+# Best Practices
+
+- Prefer explicit type conversion over relying on automatic coercion.
+- Use `===` instead of `==`.
+- Use template literals instead of string concatenation.
+- Be careful with Truthy and Falsy values in conditions.
+- 
 # Important Interview Questions
 
 1. Difference between `let`, `const`, and `var`.
